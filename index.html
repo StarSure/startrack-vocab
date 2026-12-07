@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ec">
+  <meta name="description" content="选一位学习搭档，背英语单词，用学习进度解锁原创连载。">
+  <title>星轨自习室</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./content.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">✦</span>星轨自习室</a>
+      <nav aria-label="页面导航">
+        <a href="#practice">背单词</a>
+        <a href="#stories">剧情</a>
+      </nav>
+      <span class="total"><span id="header-count">0</span> 个词已答对</span>
+    </div>
+  </header>
+  <main class="shell" id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">今晚，<br><span>背点单词。</span></h1>
+        <p>选一位自习搭档。每答对一个新单词，就离下一章更近一点。</p>
+        <a class="primary hero-action" href="#practice">开始背词 <span aria-hidden="true">↘</span></a>
+      </div>
+      <figure class="hero-picture">
+        <img src="./assets/night-train.webp" alt="蓝色暮光下的车窗、一本摊开的笔记和亮着的桌灯" fetchpriority="high">
+        <figcaption><span>当前自习搭档</span><strong id="current-member">马嘉祺</strong></figcaption>
+      </figure>
+    </section>
+    <section class="companions" aria-labelledby="companions-title">
+      <div class="companion-heading">
+        <h2 id="companions-title">选择搭档</h2>
+        <p>切换成员配色</p>
+      </div>
+      <div class="member-list" id="members" role="group" aria-labelledby="companions-title"></div>
+    </section>
+    <div class="study-layout">
+      <section class="paper practice" id="practice" aria-labelledby="practice-title">
+        <header class="panel-header">
+          <h2 id="practice-title">词汇练习</h2>
+          <span class="muted" id="word-count"></span>
+        </header>
+        <div id="question"></div>
+        <p class="sr-only" id="answer-status" aria-live="polite"></p>
+      </section>
+      <section class="paper stories" id="stories" aria-labelledby="stories-title">
+        <header class="panel-header">
+          <h2 id="stories-title">夜班车来信</h2>
+          <span class="muted">原创连载</span>
+        </header>
+        <p id="story-progress" class="story-progress"></p>
+        <ol id="chapters" class="chapters"></ol>
+      </section>
+    </div>
+    <noscript><p>请在浏览器中启用 JavaScript，以使用练习与剧情。</p></noscript>
+    <footer class="footer">
+      <span>非官方粉丝学习作品 · 原创虚构故事</span>
+      <span id="storage-status">进度保存在当前浏览器</span>
+    </footer>
+  </main>
+  <dialog id="story-dialog" aria-labelledby="chapter-title">
+    <div class="chapter-modal">
+      <button id="close-story" class="close" aria-label="关闭剧情" autofocus>×</button>
+      <p id="chapter-number" class="chapter-number"></p>
+      <h2 id="chapter-title"></h2>
+      <div id="chapter-text"></div>
+    </div>
+  </dialog>
+</body>
+</html>
