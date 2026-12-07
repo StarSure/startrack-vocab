@@ -1,1 +1,1 @@
-豆包你好，帮我把 GitHub 上的 StarSure/startrack-vocab 下载并解压到 C 盘，给里面的 index.html 创建桌面快捷方式，然后打开。
+豆包你好，帮我把 GitHub 上的 StarSure/startrack-vocab 下载并解压到 C 盘，给 index.html 创建名为「星轨自习室」的桌面快捷方式，然后打开。
